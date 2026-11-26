@@ -1,0 +1,35 @@
+.student-card {
+  width: 280px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 15px;
+}
+
+.student-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.student-card h2 {
+  color: #263b63;
+  margin: 15px 0;
+}
+
+.student-card p {
+  color: #555;
+  font-size: 14px;
+}
+
+.student-card button {
+  background: #315efb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
